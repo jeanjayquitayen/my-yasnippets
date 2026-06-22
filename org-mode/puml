@@ -1,0 +1,6 @@
+# key: <puml
+# name: puml
+# --
+#+begin_src plantuml :file images/$1.png :eval no-export
+$0
+#+end_src

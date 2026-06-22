@@ -1,0 +1,7 @@
+# -*- mode: snippet -*-
+# name: reveal_html
+# key: ,,html
+# --
+{{{reveal_html($1)}}}
+$0
+{{{reveal_html($2)}}}

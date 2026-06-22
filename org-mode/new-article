@@ -1,0 +1,10 @@
+# key: <ox-article
+# name: ox-article
+# --
+* TODO $1
+:PROPERTIES:
+:EXPORT_DATE: ${2:timestamp}
+:EXPORT_FILE_NAME: ${3:section-name}
+:END:
+
+$0

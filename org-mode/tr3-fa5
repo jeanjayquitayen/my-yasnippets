@@ -1,0 +1,5 @@
+# key: tr3-fa5
+# name: tr3-fa5
+# --
+!include <tupadr3/font-awesome-5/${1:icon name}>
+$0

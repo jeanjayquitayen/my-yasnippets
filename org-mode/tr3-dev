@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: tr3-dev
+# key: tr3-dev
+# --
+!include <tupadr3/devicons/$1>$0

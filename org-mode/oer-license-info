@@ -1,0 +1,7 @@
+# -*- mode: snippet -*-
+# name: oer-license-info
+# key: oer-license-info
+# --
+#+MACRO: licensepreamble
+#+INCLUDE: "~/.emacs.d/oer-reveal-org/license-template.org" :minlevel 2
+#+INCLUDE: "~/.emacs.d/oer-reveal-org/license-disclaimer-cc-by-sa-4.0.org"

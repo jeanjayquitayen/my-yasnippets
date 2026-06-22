@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: tupadr3-common
+# key: tr3-common
+# --
+!include <tupadr3/common>$0

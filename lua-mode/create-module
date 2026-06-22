@@ -1,0 +1,15 @@
+# -*- mode: snippet -*-
+# name: create-module
+# key: <lmodule
+# --
+help([[
+For detailed instructions, go to:
+   https://$1
+
+]])
+whatis("Version: $2")
+whatis("Keywords: $3")
+whatis("URL: $4")
+whatis("Description: $5")
+
+$0

@@ -1,0 +1,4 @@
+# key: <cap
+# name: caption
+# --
+#+CAPTION: $1

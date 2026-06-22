@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: oer-iwl
+# key: <iwl
+# --
+{{{reveallicense("${1:meta-file}", "${2:30rh}")}}}$0

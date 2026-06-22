@@ -1,0 +1,29 @@
+# -*- mode: snippet -*-
+# name: oer-slide
+# key: oer-slide
+# --
+#+SPDX-FileCopyrightText: 2025 Jean Jay Quitayen <https://null>
+#+SPDX-License-Identifier: CC-BY-SA-4.0
+#+TITLE: $1
+#+AUTHOR: $2
+#+Email: jeanjay.quitayen@asti.dost.gov.ph
+
+#+LATEX_HEADER: \setlength{\parindent}{0pt}
+#+LATEX_HEADER: \setlength{\parskip}{1em}
+
+#+INCLUDE: "~/Orgs/oer/macro.org"
+#+INCLUDE: "~/.emacs.d/oer-reveal-org/config.org"
+
+#+OPTIONS: timestamp:nil num:nil toc:1  reveal_mathjax:t
+#+OPTIONS: reveal_klipsify_src:t
+#+STARTUP: latexpreview
+#+STARTUP: showeverything
+
+#+REVEAL_MIN_SCALE: 1.0
+#+REVEAL_MAX_SCALE: 1.0
+#+REVEAL_NOTES: t
+#+REVEAL_DEFAULT_SLIDE_BACKGROUND: ./img/grey-pattern.png
+#+REVEAL_DEFAULT_SLIDE_BACKGROUND_TRANSITION: slide
+#+REVEAL_TITLE_SLIDE: ./title-slide.html
+
+$0

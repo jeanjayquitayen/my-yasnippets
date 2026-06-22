@@ -1,0 +1,5 @@
+# -*- mode: snippet -*-
+# name: tr3-fa
+# key: tr3-fa
+# --
+!include <tupadr3/font-awesome/$1>$0

@@ -1,0 +1,53 @@
+# -*- mode: snippet -*-
+# name: note template
+# key: ,,note
+# --
+#+TITLE: Note-Taking Template
+
+* TODO Course Information
+:PROPERTIES:
+:Course_Title: $1
+:Instructor: $2
+:Course_Link: $3
+:END:
+** Module/Section Notes
+*** Module/Section TItle
+- Key Concepts
+  - [Concept 1]
+  - [Concept 2]
+- Important Definitions
+  - [Definition 1]
+  - [Definition 2]
+- Code Snippets/Commands (if applicable)
+- Questions/Points for Further Research
+  - [Question 1]
+  - [Question 2]
+- Action Items/Things to Try
+  - [Action 1]
+  - [Action 2]
+** Project/Exercise Notes
+*** Project/Exercise Title
+:PROPERTIES:
+:Description:
+:END:
+- Steps Taken
+  - [Step 1]
+  - [Step 2]
+- Challenges Encountered & Solutions
+  - [Problem]
+    - [Solution]
+- Key Learnings from Project
+
+** Overall Course Summary
+*** Main Takeaways
+- [Summary Point 1]
+- [Summary Point 2]
+*** Skills Acquired/Improved
+- [Skill 1]
+- [Skill 2]
+*** Future Steps/Next Courses
+- [Next Step 1]
+- [Next Step 2]
+** Additional Resources
+*** Relevant Articles/Links
+*** Related Calendar Events

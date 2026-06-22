@@ -1,0 +1,15 @@
+# -*- mode: snippet -*-
+# name: oer-meta 
+# key: <oer-meta
+# --
+((filename . "${1:path}")
+ (licenseurl . "https://creativecommons.org/licenses/by-sa/4.0")
+ (licensetext . "CC-BY 4.0")
+ (cc:attributionName . "$2")
+ (dc:source . "$3")
+ (sourcetext . "$4")
+ (imgalt . "$5")
+ ;; (imgadapted . "converted from")
+ (texwidth . 0.5)
+)
+
